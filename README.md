@@ -23,3 +23,24 @@ All data in these projects is made-up sample data. It is not from a real company
 - 1,212 big orders (above 10,000 BDT)
 - 4,405 small orders (below 300 BDT)
 - Average customer rating: 3.91
+
+## Project 2: Stock Report Analysis with Different Conditional Formatting
+
+**Tool:** Excel
+
+**File:** Stock Report Analysis with Different Conditional Formatting.xlsx
+
+**What I did**
+1. Colored expired items red using today's date.
+2. Colored items expiring in the next 30 days yellow with a formula.
+3. Added a color scale to Stock Value.
+4. Colored Out of Stock red and Low Stock yellow using text rules.
+5. Marked duplicate SKUs.
+6. Marked the 10 biggest stock quantities with a Top 10 rule.
+7. Built a Summary sheet with formulas.
+
+**What I found (sample data, checked on 31 Dec 2026)**
+- 24,025 rows
+- 1,157 Out of Stock and 6,048 Low Stock
+- 5,234 expired items
+- 2,144 items expiring in the next 30 days
