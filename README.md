@@ -44,3 +44,27 @@ All data in these projects is made-up sample data. It is not from a real company
 - 1,157 Out of Stock and 6,048 Low Stock
 - 5,234 expired items
 - 2,144 items expiring in the next 30 days
+
+## Project 3: Online Store Report and Dashboard with Pivot Tables
+
+**Tool:** Excel
+
+**File:** Project3_Pivot_Dashboard.xlsx
+
+**What I did**
+1. Turned the data into an Excel Table.
+2. Built three Pivot Tables: sales by city, by category and by month.
+3. Made a Pivot Chart for each one.
+4. Styled the charts in a dark theme.
+5. Put all charts on one Dashboard sheet.
+6. Added a Category Slicer connected to all three charts.
+
+**What I found (sample data)**
+- 26,000 orders adding up to 56,377,877 BDT
+- Dhaka brings in the most sales (21,397,194 BDT)
+- Fashion is the top category (21,527,261 BDT)
+- Sales are highest in March, April, November and December
+- 24,025 rows
+- 1,157 Out of Stock and 6,048 Low Stock
+- 5,234 expired items
+- 2,144 items expiring in the next 30 days
